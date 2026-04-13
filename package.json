@@ -1,19 +1,17 @@
 {
-  "name": "buddha-air-backend",
+  "name": "buddha-air-tracker",
   "version": "1.0.0",
-  "main": "api/index.js",
+  "description": "Buddha Air Flight Tracker - Live flights from KTM",
+  "main": "api/flights.js",
   "scripts": {
-    "start": "node api/index.js",
-    "dev": "nodemon api/index.js",
-    "vercel-build": "echo Hello"
+    "dev": "node api/flights.js",
+    "start": "node api/flights.js"
   },
   "dependencies": {
-    "express": "^4.18.2",
-    "cors": "^2.8.5",
     "axios": "^1.6.0",
     "cheerio": "^1.0.0-rc.12"
   },
-  "devDependencies": {
-    "nodemon": "^3.0.1"
-  }
+  "keywords": ["buddha-air", "flight-tracker", "ktm", "nepal"],
+  "author": "",
+  "license": "MIT"
 }
